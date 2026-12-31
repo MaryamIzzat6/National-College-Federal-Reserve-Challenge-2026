@@ -80,8 +80,7 @@ However, our analysis suggested that some labor market weakness reflected constr
 Ultimately, we placed greater weight on persistent inflation and the risk of inflation expectations becoming less anchored.
 
 ## Project Files
-
-- [Monetary Policy Analysis and Recommendation — 32-Slide Presentation](Monetary_Policy_Presentation.pdf)
+- [Monetary Policy Analysis and Recommendation](Monetary_Policy_Presentation.pdf)
 
 ## Project Context
 
